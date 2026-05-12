@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/personal projects/project 1/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -I\"D:/personal projects/project 1/include\" -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\threadpool.dir\\src\\threadpool.cpp.obj -c \"D:\\personal projects\\project 1\\src\\threadpool.cpp\"",
+  "file": "D:\\personal projects\\project 1\\src\\threadpool.cpp",
+  "output": "CMakeFiles\\threadpool.dir\\src\\threadpool.cpp.obj"
+},
+{
+  "directory": "D:/personal projects/project 1/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -I\"D:/personal projects/project 1/include\" -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\threadpool.dir\\src\\worker.cpp.obj -c \"D:\\personal projects\\project 1\\src\\worker.cpp\"",
+  "file": "D:\\personal projects\\project 1\\src\\worker.cpp",
+  "output": "CMakeFiles\\threadpool.dir\\src\\worker.cpp.obj"
+},
+{
+  "directory": "D:/personal projects/project 1/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -I\"D:/personal projects/project 1/include\" -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\threadpool.dir\\src\\task_queue.cpp.obj -c \"D:\\personal projects\\project 1\\src\\task_queue.cpp\"",
+  "file": "D:\\personal projects\\project 1\\src\\task_queue.cpp",
+  "output": "CMakeFiles\\threadpool.dir\\src\\task_queue.cpp.obj"
+},
+{
+  "directory": "D:/personal projects/project 1/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -I\"D:/personal projects/project 1/include\" -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\example.dir\\examples\\main.cpp.obj -c \"D:\\personal projects\\project 1\\examples\\main.cpp\"",
+  "file": "D:\\personal projects\\project 1\\examples\\main.cpp",
+  "output": "CMakeFiles\\example.dir\\examples\\main.cpp.obj"
+},
+{
+  "directory": "D:/personal projects/project 1/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -I\"D:/personal projects/project 1/include\" -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\benchmark.dir\\benchmarks\\benchmark.cpp.obj -c \"D:\\personal projects\\project 1\\benchmarks\\benchmark.cpp\"",
+  "file": "D:\\personal projects\\project 1\\benchmarks\\benchmark.cpp",
+  "output": "CMakeFiles\\benchmark.dir\\benchmarks\\benchmark.cpp.obj"
+}
+]
